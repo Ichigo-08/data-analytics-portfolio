@@ -1,47 +1,18 @@
-# data-analytics-portfolio
-My portfolio of Business Intelligence, Data Analytics and Business Analytics projects
-# Data Analytics Portfolio
+## 📊 Featured Power BI Projects
 
-**Data Analyst | Business Analyst**
-
-Welcome to my data analytics portfolio! I am a Business Analytics student at PES University with an interest in transforming data into meaningful insights that support business decision-making.
-
-This repository showcases my hands-on projects using data analytics, business intelligence, and data visualisation tools, with a focus on solving practical business problems.
-
-## Power BI Projects
+Explore my data analytics projects, built using Power BI to transform data into meaningful insights and support data-driven decision-making.
 
 ### 1. Financial Analytics Dashboard
-An interactive Power BI project focused on financial data analysis and visualisation.
+Analyzes financial performance, revenue, expenses, and budget utilization.
 
-- **Tools:** Power BI, DAX
-- **Files:** PBIX dashboard and PDF report
+[View Financial Analytics Project](./01-Financial-Analytics/)
 
 ### 2. HR Analytics Dashboard
-A human resources analytics project exploring workforce and HR-related data through interactive visualisations.
+Explores workforce demographics, salary distribution, hiring trends, and employee performance.
 
-- **Tools:** Power BI, DAX
-- **Files:** PBIX dashboard and PDF report
+[View HR Analytics Project](./02-HR-Analytics/)
 
 ### 3. NBA Performance Analytics Dashboard
-A sports analytics project using NBA player performance data to explore player statistics and performance patterns.
+Analyzes NBA player performance, scoring, efficiency, playmaking, and scouting insights.
 
-- **Tools:** Power BI, DAX
-- **Files:** PBIX dashboard and PDF report
-
-## Technical Skills
-
-- **Data Visualisation:** Power BI, Tableau, Excel
-- **Data Analysis:** SQL, Python, Excel
-- **Business Analytics:** KPI Analysis, Dashboard Development, Data Interpretation
-- **Other Interests:** GenAI and Agentic AI
-
-## Education
-
-**PES University**  
-Bachelor of Business Administration (BBA) – Business Analytics Honours
-
-## Connect
-
-I am interested in opportunities across Data Analytics, Business Analytics, and Business Intelligence.
-
-Feel free to explore my projects and connect with me professionally.
+[View NBA Performance Analytics Project](./03-NBA-Performance-Analytics/)
